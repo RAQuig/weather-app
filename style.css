@@ -1,0 +1,125 @@
+/* --- General Page Setup --- */
+body {
+    /* A nice sky-blue to deep-purple gradient */
+    background: linear-gradient(135deg, #00b4db, #0083b0);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+/* --- The Glass Card --- */
+.app-container {
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    backdrop-filter: blur(10px); /* The "frosty" glass effect */
+    padding: 2rem;
+    border-radius: 25px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+h1 {
+    color: white;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    margin-bottom: 1.5rem;
+}
+
+/* --- Search Area --- */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #ff8c00; /* Sunny orange */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #e67e00;
+}
+
+/* --- Result Card --- */
+.result-card {
+    background: rgba(255, 255, 255, 0.4);
+    padding: 1.5rem;
+    border-radius: 20px;
+    animation: fadeIn 0.5s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+#city-name {
+    font-size: 1.8rem;
+    margin: 0;
+    color: #222;
+}
+
+.temp {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #111;
+}
+
+.desc {
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+/* --- Details Grid (Humidity/Wind) --- */
+.details {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding-top: 1.5rem;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+}
+
+.col span {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.col p {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 5px 0 0 0;
+}
+
+/* Simple animation for when weather appears */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
